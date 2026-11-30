@@ -1,8 +1,8 @@
 # Spec — TASK-7 Estimates in whole hours
 
 - Ticket: [docs/tickets/TASK-7.md](../tickets/TASK-7.md)
-- Status: **draft**, waiting for approval. No implementation before the approval below is filled in.
-- Approval: <!-- Approved by @evgenyadev on YYYY-MM-DD; filled in by the approver, in a commit of their own -->
+- Status: **approved**. Implementation may start.
+- Approval: Approved by @evgenyadev on 2026-11-30.
 
 ## Behaviour
 
