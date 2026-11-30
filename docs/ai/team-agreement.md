@@ -12,6 +12,11 @@ Levels: **L0** no agent · **L1** agent suggests, human writes · **L2** agent w
 "CI" means `.github/workflows/ci.yml`: `npm test`, `npm run typecheck`, `npm run hook:test`, `npm run harness:check`.
 It runs on every push and PR, whoever wrote the change.
 
+Every PR also runs the **trace gate** (`.github/workflows/trace-gate.yml`): key in the title, `Refs:` on every
+commit, an evidence file naming the head's code revision (`.claude/rules/commits.md`). It applies to every row
+below: an agent may write the trailers and the evidence, but the gate, not the agent, decides that they are there.
+Agent involvement is recorded per commit (`Assisted-by:`) and in the PR's "Agent involvement" field.
+
 | Change type | Level | Evidence that earns this level | Enforced by | Who signs off |
 |---|---|---|---|---|
 | Tests only (`*.test.ts`, `*.test.mjs`) | L3 now, L4 target | Each new test fails on the code before the change and passes after; CI green | CI | Any member; weekly sample at L4 |
