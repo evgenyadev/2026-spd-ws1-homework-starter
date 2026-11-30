@@ -12,6 +12,8 @@ Tiny Next.js 16 app: a task API over SQLite (`node:sqlite`). Node 22.13 or newer
 
 ## Done means
 `npm test` and `npm run typecheck` are green, and new behaviour has a test.
+Ticket work: branch `<KEY>-<slug>`, approved spec in `docs/specs/<KEY>.md`, commit trailers and an evidence file
+(`.claude/rules/commits.md`); CI's trace gate fails the PR without them.
 
 ## Hard rules
 - Committed migrations never change. Add `db/migrations/NNN_name.sql` with skill `add-migration`; a hook blocks edits.
