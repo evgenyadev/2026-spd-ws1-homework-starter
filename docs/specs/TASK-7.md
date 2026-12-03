@@ -91,3 +91,10 @@ already works). The evidence records the failing run and the passing run.
 - Evidence `docs/evidence/TASK-7/whole-hours.md` names the code revision and shows: the tests failing before the
   change, passing after, typecheck, `curl -i` against a running server for 201 / 422 / no estimate, and the local
   trace gate.
+
+## Note, 2026-12-03
+
+The test list above says R5 fails on the current code. It did not: on `e7d1cb1` (the failing tests, old
+`lib/tasks.ts`) R5 passed. `JSON.parse` turns raw `2.0` into the number `2`, and the old code accepted any
+number in 1..40. R5 stays as a regression test; read the exception list above as "U1, U2, U14, R1, R4, R5".
+Delivered behaviour is unchanged. Evidence: `docs/evidence/TASK-7/spec-r5-note.md`.
